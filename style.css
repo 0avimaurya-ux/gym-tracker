@@ -1,0 +1,1 @@
+body{font-family:Arial;background:#111;color:#fff;text-align:center}.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:420px;margin:auto}.d{background:#333;padding:12px;border-radius:8px;cursor:pointer}.on{background:#1fa34a}
